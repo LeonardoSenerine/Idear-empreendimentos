@@ -26,28 +26,17 @@ O layout segue a referência editorial: título com número, uma linha curta, te
 | 4 | Igual ao 2, espelhado: foto à esquerda e barra azul à direita | 3. Diferenciais raros | Pé-direito alto, espaço gourmet com piscina e prainha, 40 m² livres e quatro vagas. | `gourmet-mesa` |
 | 5 | Igual ao 1, em fundo azul com detalhes dourados | Conheça a casa | 240 m², 3 suítes e 4 vagas no Ecologie Residencial, em Itatiba. Agende sua visita: (11) 98389-5608, WhatsApp. | `closet` |
 
-## Filtro nas fotos
+## Fotos e logos
 
-As fotos de `fotos-com-filtro/` já estão tratadas e podem ir direto para o Canva. O tratamento tem:
-- mais contraste;
-- tom quente, com realces dourados;
-- uma luz suave de fim de tarde nas fachadas;
-- saturação um pouco maior;
-- vinheta leve e nitidez.
+As fotos originais e os logos estão em `fotos-para-o-canva/`, numerados pelo slide em que entram.
 
-Para tratar outra foto da casa do mesmo jeito, rode o `filtro.py` (use 0.35 no final para fachadas):
-
-```bash
-python3 criativos/carrossel-o-que-valoriza/fotos-com-filtro/filtro.py public/images/casa/suite-principal.webp saida.jpg
-```
-
-No Canva, um efeito parecido sai em "Editar foto" > "Ajustar": temperatura +15, contraste +15, realces -10, sombras -10, saturação +10 e vinheta 15.
+Para melhorar as fotos no Canva, use "Editar foto" > "Ajustar" com ajustes leves: contraste +10, realces -10, sombras +10, nitidez +15 e saturação +5. Deixe a temperatura em 0 para os brancos não amarelarem.
 
 ## Como levar para o Canva
 
 **Mais rápido:** crie um "Post do Instagram (retrato) 1080 × 1350" com 5 páginas e coloque um JPG desta pasta em cada página.
 
-**Editável:** envie as fotos de `fotos-com-filtro/` e os logos de `public/brand/`, depois monte cada slide pela tabela acima. Para gerar uma base no Canva IA, use este prompt:
+**Editável:** envie as fotos de `fotos-para-o-canva/`, depois monte cada slide pela tabela acima. Para gerar uma base no Canva IA, use este prompt:
 
 > Crie um carrossel de Instagram com 5 slides de 1080 × 1350 em estilo editorial de imobiliária de alto padrão. Fundo marfim #FAF8F4, títulos em Cormorant Garamond no azul #20344E com número do tópico em bronze #716B4C, uma linha curta embaixo do título e um texto de no máximo 20 palavras em Sora cinza #5B6570. Cada slide tem uma foto alta ocupando a metade da largura, às vezes com um canto cortado na diagonal, linhas finas em bronze formando moldura e rodapé "IDEAR | UMA CASA POR VEZ". Use barras verticais e faixas de rodapé em azul #20344E. O último slide tem fundo azul com detalhes em dourado #B7A968.
 
