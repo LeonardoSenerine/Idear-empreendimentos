@@ -1,54 +1,61 @@
 # Carrossel "O que faz uma casa valer mais"
 
 5 slides de 1080 × 1350 px (retrato 4:5 do Instagram), prontos para publicar.
-É um carrossel contínuo: as fotos atravessam de um slide para o seguinte e se completam quando a pessoa desliza.
-O arquivo `panorama.jpg` mostra a peça inteira, com 5400 × 1350 px.
+O layout segue a referência editorial: título com número, uma linha curta, texto direto e uma foto grande ao lado.
 
 ## Identidade
 
 | Uso | Cor | Hex |
 | --- | --- | --- |
-| Títulos, fundo do último slide | Azul Idear | `#20344E` |
-| Números, linhas finas, símbolo | Bronze Idear | `#716B4C` |
+| Títulos, barras e faixas escuras | Azul Idear | `#20344E` |
+| Números, quadrado e linhas finas | Bronze Idear | `#716B4C` |
 | Detalhes sobre o azul | Dourado de apoio | `#B7A968` |
-| Fundo principal | Marfim | `#FAF8F4` |
+| Fundo | Marfim | `#FAF8F4` |
 | Textos de apoio | Pedra | `#5B6570` |
-| Divisórias | Linha | `#DDD7CB` |
 
-- Títulos: **Cormorant Garamond** (regular). Textos: **Sora** (light ou regular). As duas existem no Canva.
-- Sem emojis e sem exclamações.
+- Títulos: **Cormorant Garamond** (regular). Textos: **Sora** (light). As duas existem no Canva.
 - Todo render leva o selo "Imagem ilustrativa".
-- Uma linha fina em bronze corre por baixo dos 5 slides e liga um slide ao outro.
 
-## Slides e fotos que atravessam
+## Slides
 
-1. **Capa**: "O que faz uma casa valer mais." / "Três pontos que cuidamos em cada projeto, em Itatiba." / "Deslize". A foto `piscina`, em arco, começa aqui e termina no slide 2.
-2. **1. Localização e entorno**: "Loteamento fechado, cercado de mata, com portaria 24 horas. A 10 km do centro de Itatiba, com acesso pela Bandeirantes e pela Anhanguera." A foto `fachada-frontal` começa aqui e termina no slide 3.
-3. **2. Acabamentos que duram**: "Pedra natural na fachada, painel de madeira com luz embutida e porcelanato efeito granilite do piso ao teto." A foto `jantar` começa aqui e termina no slide 4.
-4. **3. Diferenciais raros**: pé-direito alto no hall e na sala; espaço gourmet e piscina com prainha; espaço livre de 40 m²; escritório com banheiro. A foto `gourmet-mesa` começa aqui e termina no slide 5.
-5. **Agende uma visita** (fundo azul): "Veja cada detalhe de perto." / 240 m², 3 suítes, 4 vagas / "Ecologie Residencial, Itatiba. Entrega prevista para março de 2027." / "Agende uma visita: WhatsApp (11) 98389-5608" / "Uma casa por vez, do terreno à entrega das chaves." / @idearempreendimentos.
+| Slide | Layout | Título | Texto | Foto |
+| --- | --- | --- | --- | --- |
+| 1 | Moldura de linha fina com quadrado no canto, texto à esquerda, logo centralizado embaixo, foto alta à direita e bloco azul sob a foto | O que faz uma casa valer mais | Três pontos que sustentam o valor de um imóvel ao longo do tempo. | `piscina` |
+| 2 | Barra azul vertical à esquerda, número em bronze, foto à direita com o canto superior esquerdo cortado | 1. Localização e entorno | Condomínio fechado cercado de mata, portaria 24 horas e a 15 minutos do centro de Itatiba. | `fachada-perspectiva` |
+| 3 | Foto à esquerda com o canto inferior direito cortado, número grande, ponto dourado e faixa azul no rodapé com o símbolo | 2. Qualidade dos acabamentos | Pedra natural, madeira com luz embutida e granilite do piso ao teto. Materiais que não saem de moda. | `jantar` |
+| 4 | Igual ao 2, espelhado: foto à esquerda e barra azul à direita | 3. Diferenciais raros | Pé-direito alto, espaço gourmet com piscina e prainha, 40 m² livres e quatro vagas. | `gourmet-mesa` |
+| 5 | Igual ao 1, em fundo azul com detalhes dourados | Conheça a casa | 240 m², 3 suítes e 4 vagas no Ecologie Residencial, em Itatiba. Agende sua visita: (11) 98389-5608, WhatsApp. | `closet` |
 
-As imagens estão em `public/images/casa/` e os logos em `public/brand/`.
+## Filtro nas fotos
+
+As fotos de `fotos-com-filtro/` já estão tratadas e podem ir direto para o Canva. O tratamento tem:
+- mais contraste;
+- tom quente, com realces dourados;
+- uma luz suave de fim de tarde nas fachadas;
+- saturação um pouco maior;
+- vinheta leve e nitidez.
+
+Para tratar outra foto da casa do mesmo jeito, rode o `filtro.py` (use 0.35 no final para fachadas):
+
+```bash
+python3 criativos/carrossel-o-que-valoriza/fotos-com-filtro/filtro.py public/images/casa/suite-principal.webp saida.jpg
+```
+
+No Canva, um efeito parecido sai em "Editar foto" > "Ajustar": temperatura +15, contraste +15, realces -10, sombras -10, saturação +10 e vinheta 15.
 
 ## Como levar para o Canva
 
-**Opção 1, mais rápida:** crie um design "Post do Instagram (retrato) 1080 × 1350" com 5 páginas e coloque um JPG desta pasta em cada página, na ordem.
+**Mais rápido:** crie um "Post do Instagram (retrato) 1080 × 1350" com 5 páginas e coloque um JPG desta pasta em cada página.
 
-**Opção 2, editável no Canva:**
-1. Crie um design personalizado de **5400 × 1350 px**, que equivale aos 5 slides lado a lado.
-2. Ative as réguas e coloque guias verticais em 1080, 2160, 3240 e 4320 px, que são os cortes entre os slides.
-3. Monte a peça usando `panorama.jpg` como referência. Cada foto deve passar por cima de uma guia, para continuar no slide seguinte.
-4. Baixe o design e corte em 5 partes de 1080 px. O Canva não corta sozinho: use um site de "Instagram grid/panorama splitter" ou peça que eu corte para você.
+**Editável:** envie as fotos de `fotos-com-filtro/` e os logos de `public/brand/`, depois monte cada slide pela tabela acima. Para gerar uma base no Canva IA, use este prompt:
 
-Se quiser usar o Canva IA para gerar variações, use este prompt e depois troque as fotos pelos renders da casa:
-
-> Crie um carrossel panorâmico contínuo de Instagram com 5 slides de 1080 × 1350, em estilo editorial e sóbrio. Fundo marfim #FAF8F4, títulos em Cormorant Garamond no azul #20344E, textos curtos em Sora no cinza #5B6570 e números de tópico em bronze #716B4C. As fotos de arquitetura e interiores ficam entre os slides e continuam de um slide para o outro. Use uma linha fina em bronze passando por todos os slides. O último slide tem fundo azul #20344E com detalhes em dourado #B7A968. Slide 1: "O que faz uma casa valer mais." com a foto em arco. Slides 2 a 4: os tópicos 1. Localização e entorno, 2. Acabamentos que duram e 3. Diferenciais raros. Slide 5: "Veja cada detalhe de perto.", os números 240 m², 3 suítes e 4 vagas e o botão "Agende uma visita".
+> Crie um carrossel de Instagram com 5 slides de 1080 × 1350 em estilo editorial de imobiliária de alto padrão. Fundo marfim #FAF8F4, títulos em Cormorant Garamond no azul #20344E com número do tópico em bronze #716B4C, uma linha curta embaixo do título e um texto de no máximo 20 palavras em Sora cinza #5B6570. Cada slide tem uma foto alta ocupando a metade da largura, às vezes com um canto cortado na diagonal, linhas finas em bronze formando moldura e rodapé "IDEAR | UMA CASA POR VEZ". Use barras verticais e faixas de rodapé em azul #20344E. O último slide tem fundo azul com detalhes em dourado #B7A968.
 
 ## Legenda sugerida
 
-O que faz uma casa valer mais com o tempo? Localização, acabamentos que duram e diferenciais difíceis de encontrar. A casa à venda no Ecologie Residencial, em Itatiba, reúne os três: 240 m², 3 suítes, piscina com prainha e espaço gourmet completo.
+O que faz uma casa valer mais com o tempo? Localização, acabamentos que não saem de moda e diferenciais difíceis de encontrar. A casa à venda no Ecologie Residencial, em Itatiba, reúne os três.
 
-Agende uma visita pelo WhatsApp (11) 98389-5608 ou pelo link na bio.
+Agende sua visita pelo WhatsApp (11) 98389-5608 ou pelo link na bio.
 
 Imagens ilustrativas. Móveis e decoração são sugestões de ambientação e não acompanham o imóvel.
 
