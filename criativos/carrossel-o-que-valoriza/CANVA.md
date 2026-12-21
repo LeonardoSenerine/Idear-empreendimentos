@@ -21,8 +21,8 @@ O layout segue a referência editorial: título com número, uma linha curta, te
 
 | Slide | Layout | Título | Texto | Foto |
 | --- | --- | --- | --- | --- |
-| 1 | Moldura de linha fina com quadrado no canto, texto à esquerda, logo centralizado embaixo, foto alta à direita e bloco azul sob a foto | O que faz uma casa valer mais | Três pontos que sustentam o valor de um imóvel ao longo do tempo. | `piscina` |
-| 2 | Barra azul vertical à esquerda, número em bronze, foto à direita com o canto superior esquerdo cortado | 1. Localização e entorno | Condomínio fechado cercado de mata, portaria 24 horas e a 15 minutos do centro de Itatiba. | `fachada-perspectiva` |
+| 1 | Moldura de linha fina com quadrado no canto, texto à esquerda, logo centralizado embaixo, foto alta à direita e bloco azul sob a foto | O que faz uma casa valer mais | Três pontos que sustentam o valor de um imóvel ao longo do tempo. | `fachada-perspectiva` (aproximada na casa e na escada iluminada) |
+| 2 | Barra azul vertical à esquerda, número em bronze, foto à direita com o canto superior esquerdo cortado | 1. Localização e entorno | Condomínio fechado cercado de mata, portaria 24 horas e a 15 minutos do centro de Itatiba. | `piscina` |
 | 3 | Foto à esquerda com o canto inferior direito cortado, número grande, ponto dourado e faixa azul no rodapé com o símbolo | 2. Qualidade dos acabamentos | Entregue com revestimentos nos banheiros, louças e metais. Móveis e marcenaria das fotos são apenas sugestão. | `jantar` |
 | 4 | Igual ao 2, espelhado: foto à esquerda e barra azul à direita | 3. Diferenciais raros | Pé-direito alto, espaço gourmet com piscina e prainha, 40 m² livres e quatro vagas. | `gourmet-mesa` |
 | 5 | Igual ao 1, em fundo azul com detalhes dourados | Conheça a casa | 240 m², 3 suítes e 4 vagas no Ecologie Residencial, em Itatiba. Quadro "Entrega": sem móveis e decoração, com revestimentos nos banheiros, louças e metais. Agende sua visita: (11) 98389-5608, WhatsApp. | `closet` |
