@@ -14,7 +14,8 @@ O layout segue a referência editorial: título com número, uma linha curta, te
 | Textos de apoio | Pedra | `#5B6570` |
 
 - Títulos: **Cormorant Garamond** (regular). Textos: **Sora** (light). As duas existem no Canva.
-- Todo render leva o selo "Imagem ilustrativa".
+- Toda foto leva o selo "Imagem ilustrativa, sugestão de decoração": a casa é entregue sem móveis, marcenaria, eletrodomésticos e decoração, com revestimentos nos banheiros, louças e metais.
+- Tamanhos usados: títulos de 80 a 100 px, textos de 30 px e rodapé de 18 px.
 
 ## Slides
 
@@ -22,9 +23,9 @@ O layout segue a referência editorial: título com número, uma linha curta, te
 | --- | --- | --- | --- | --- |
 | 1 | Moldura de linha fina com quadrado no canto, texto à esquerda, logo centralizado embaixo, foto alta à direita e bloco azul sob a foto | O que faz uma casa valer mais | Três pontos que sustentam o valor de um imóvel ao longo do tempo. | `piscina` |
 | 2 | Barra azul vertical à esquerda, número em bronze, foto à direita com o canto superior esquerdo cortado | 1. Localização e entorno | Condomínio fechado cercado de mata, portaria 24 horas e a 15 minutos do centro de Itatiba. | `fachada-perspectiva` |
-| 3 | Foto à esquerda com o canto inferior direito cortado, número grande, ponto dourado e faixa azul no rodapé com o símbolo | 2. Qualidade dos acabamentos | Pedra natural, madeira com luz embutida e granilite do piso ao teto. Materiais que não saem de moda. | `jantar` |
+| 3 | Foto à esquerda com o canto inferior direito cortado, número grande, ponto dourado e faixa azul no rodapé com o símbolo | 2. Qualidade dos acabamentos | Entregue com revestimentos nos banheiros, louças e metais. Móveis e marcenaria das fotos são apenas sugestão. | `jantar` |
 | 4 | Igual ao 2, espelhado: foto à esquerda e barra azul à direita | 3. Diferenciais raros | Pé-direito alto, espaço gourmet com piscina e prainha, 40 m² livres e quatro vagas. | `gourmet-mesa` |
-| 5 | Igual ao 1, em fundo azul com detalhes dourados | Conheça a casa | 240 m², 3 suítes e 4 vagas no Ecologie Residencial, em Itatiba. Agende sua visita: (11) 98389-5608, WhatsApp. | `closet` |
+| 5 | Igual ao 1, em fundo azul com detalhes dourados | Conheça a casa | 240 m², 3 suítes e 4 vagas no Ecologie Residencial, em Itatiba. Quadro "Entrega": sem móveis e decoração, com revestimentos nos banheiros, louças e metais. Agende sua visita: (11) 98389-5608, WhatsApp. | `closet` |
 
 ## Fotos e logos
 
@@ -42,7 +43,7 @@ Para melhorar as fotos no Canva, use "Editar foto" > "Ajustar" com ajustes leves
 
 ## Legenda sugerida
 
-O que faz uma casa valer mais com o tempo? Localização, acabamentos que não saem de moda e diferenciais difíceis de encontrar. A casa à venda no Ecologie Residencial, em Itatiba, reúne os três.
+O que faz uma casa valer mais com o tempo? Localização, acabamentos de qualidade e diferenciais difíceis de encontrar. A casa à venda no Ecologie Residencial, em Itatiba, reúne os três.
 
 Agende sua visita pelo WhatsApp (11) 98389-5608 ou pelo link na bio.
 
